@@ -1,0 +1,1 @@
+{"model": "Decision Tree", "MAE": 60.01, "RMSE": 93.63, "R2_test": 0.8197, "R2_cv": 0.564}

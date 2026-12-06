@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.zip
+*.log
+
+# Project-specific exclusions
+.gradio/
+New folder/
+New folder (2)/
+AI/
+GitHub/
+*.docx
+sliit_logo_*.png
+EDA/Applied-Vitamin-D3-K2-60-Capsules-Facts.jpg
